@@ -23,7 +23,7 @@ Na samym początku trzeba utworzyć plik ```config/parameters.json```. Dobrym po
 
 4) Ustawić swoją rolę:
 ```
-?- findRoles([R]), db:add(game:role(R)).
+?- findRoles([R]), db:add(game_role(R)).
 ```
 
 5) Teraz można korzystać z funkcji oferowanych przez moduł ```game``` i ```db```, badać stan gry, dostępne akcje, etc.
