@@ -1,5 +1,5 @@
 ### Przygotowanie
-Aby manualnie testować działanie projektu należy samodzielnie wykonać akcje przygotowujące program do działania. Przykładowe zasady do gry ```Cell Puzzle``` (która 'nie do końca' działa) znajdują się w pliku ```CellPuzzle.pl```.
+Aby manualnie testować działanie projektu należy samodzielnie wykonać akcje przygotowujące program do działania. Przykładowe zasady do gry ```Cell Puzzle``` i ```hitori``` znajdują się w folderze głównym.
 
 Na samym początku trzeba utworzyć plik ```config/parameters.json```. Dobrym pomysłem jest skopiowanie zawartości ```config/parameters.json.dist```, zawierającego domyślne wartości.
 
