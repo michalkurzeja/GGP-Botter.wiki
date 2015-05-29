@@ -1,5 +1,7 @@
 Aby manualnie testować działanie projektu należy samodzielnie wykonać akcje przygotowujące program do działania. Przykładowe zasady do gry ```Cell Puzzle``` (która 'nie do końca' działa) znajdują się w pliku ```CellPuzzle.pl```.
 
+0) Na samym początku trzeba utworzyć plik ```parameters.json```. Dobrym pomysłem jest skopiowanie zawartości ```parameters.json.dist```, zawierającego domyślne wartości.
+
 1) Należy zaimportować moduły:
 ```
 ?- [game], [db], [rules], [state], [botLoader].
