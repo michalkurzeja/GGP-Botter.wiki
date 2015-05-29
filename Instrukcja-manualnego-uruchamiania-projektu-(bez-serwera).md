@@ -36,11 +36,11 @@ Na samym początku trzeba utworzyć plik ```config/parameters.json```. Dobrym po
 
 7) Aby uaktualnić stan gry:
 ```
-?- state:compute(Moves).
+?- state:saveState(State).
 ```
-```Moves``` jest <strong>listą</strong> ruchów! Np.:
+```State``` jest <strong>listą</strong> faktów! Np.:
 ```
-?- bot:play(P), state:compute([P]).
+?- game:findCurrentState(CurrentState), game:findRoles(Roles), bot:play(P), game:findNext(Roles, [P], CurrentState, NextState), state:saveState(NextState).
 ```
 
 8) Uaktualnianie stanu a także akcja wybrana przez bota logowane są do plików, znajdujących się w folderze ```log```. Można programowo 'wyczyścić' plik poprzez:
